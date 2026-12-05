@@ -16,7 +16,7 @@ permissions:
 
 jobs:
   ci:
-    uses: mbologna/.github/.github/workflows/node-ci.yml@9f87ecddca50363e8e60d1c3f22edc1bfb10e762 # main
+    uses: mbologna/.github/.github/workflows/node-ci.yml@a4be3f9f43e28b86a2257af92550de1b7a855ea7 # main
     with:
       enable_audit: true
 
@@ -27,7 +27,7 @@ jobs:
     permissions:
       contents: write
       actions: write
-    uses: mbologna/.github/.github/workflows/auto-release.yml@9f87ecddca50363e8e60d1c3f22edc1bfb10e762 # main
+    uses: mbologna/.github/.github/workflows/auto-release.yml@a4be3f9f43e28b86a2257af92550de1b7a855ea7 # main
     with:
       strategy: conventional
       dispatch_workflow: publish.yml
